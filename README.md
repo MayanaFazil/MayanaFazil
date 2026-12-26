@@ -86,6 +86,12 @@
 
 ##### 📅 2026 Monthly Badges
 <p align="center">
+  <img src="https://assets.leetcode.com/static_assets/marketing/11.gif" height="100" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/10.gif" height="100" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/9.gif" height="100" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/8.gif" height="100" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/7.gif" height="100" />
+  <br/>
   <img src="https://assets.leetcode.com/static_assets/marketing/6.gif" height="100" />
   <img src="https://assets.leetcode.com/static_assets/marketing/5.gif" height="100" />
   <img src="https://assets.leetcode.com/static_assets/marketing/4.gif" height="100" />
