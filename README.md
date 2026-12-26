@@ -21,7 +21,6 @@
 - 💻 Building projects like **[ShadowSwitch](https://github.com/MayanaFazil/ShadowSwitch)**  
 - 📚 Consistently practicing on **LeetCode** and other coding platforms  
 - ✍️ I write tech articles here: [linktr.ee/fazil_2125](https://linktr.ee/fazil_2125)  
-- 📄 [Check out my resume](https://drive.google.com/file/d/17-em6ULLTQWd8OyGzdcJsb8ZWgIOSr3N/view)  
 - 📬 Reach me: **mohammedfazilkhanmayana@gmail.com**
 
 ---
